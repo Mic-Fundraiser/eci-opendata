@@ -1,28 +1,31 @@
 # European Citizens' Initiatives — Open Data
 
-Complete dataset of all **European Citizens' Initiatives** (ECIs) registered by the European Commission since 2012.
+Complete dataset of all **European Citizens' Initiatives** (ECIs) registered by the European Commission since 2012, plus the registration requests the Commission refused.
 
-🔗 Interactive dashboard: [ice.michelangelogigli.it](https://ice.michelangelogigli.it)
+🔗 Interactive dashboard: [eci.eumans.eu](https://eci.eumans.eu)
+
+**Snapshot of 31 October 2026:** 162 initiatives (136 registered, 26 refused requests).
 
 ## Contents
 
-### SQLite (`data/eci.db`)
+### SQLite (`eci.db`)
 
 | Table | Rows | Description |
 |---|---|---|
-| `initiatives` | 153 | Core initiative data: status, dates, total signatures, funding |
-| `members` | 1,162 | Organisers (representative, substitute, members) |
-| `categories` | 134 | Topic areas per initiative |
-| `signatures_per_country` | 1,791 | Signature counts by EU country |
-| `funding_sources` | 469 | Declared sponsors and amounts |
-| `progress_timeline` | 544 | Status history (registered → ongoing → answered…) |
-| `linguistic_versions` | 2,689 | Title, objectives and annex in all 24 official EU languages |
+| `initiatives` | 162 | Core initiative data: status, dates, total signatures, funding |
+| `members` | 1,267 | Organisers (representative, substitute, members) |
+| `categories` | 153 | Topic areas per initiative |
+| `signatures_per_country` | 1,980 | Signature counts by EU country |
+| `funding_sources` | 483 | Declared sponsors and amounts |
+| `progress_timeline` | 566 | Status history (registered → ongoing → answered…) |
+| `linguistic_versions` | 2,856 | Title, objectives and annex in all 24 official EU languages |
+| `signatures_history` | 27,928 | Total signatures of each initiative, one row per day since 5 May 2026 |
 
-### CSV (`csv/`)
+### CSV
 
-Same data exported as CSV for those who don't use SQLite.
+One file per table (`initiatives.csv`, `members.csv`, …, `signatures_history.csv`), for those who don't use SQLite.
 
-### JSON (`data/`)
+### JSON
 
 - `index.json` — compact list of all initiatives
 - `stats.json` — aggregates: signatures by country, top initiatives, funding, categories
@@ -49,6 +52,12 @@ WHERE sponsor_name IS NOT NULL
 GROUP BY sponsor_name
 ORDER BY total DESC
 LIMIT 20;
+
+-- Signatures day by day for one initiative
+SELECT snapshot_at, total_signatures
+FROM signatures_history
+WHERE pub_reg_num = 'ECI(2026)000010'
+ORDER BY snapshot_at;
 ```
 
 ## Source
@@ -56,9 +65,11 @@ LIMIT 20;
 All data comes from the official European Commission ECI register:
 [citizens-initiative.europa.eu](https://citizens-initiative.europa.eu)
 
+`signatures_history` is not published by the register: ECI Explorer saves each initiative's total once a day. Days when the register could not be read are missing (for example 22–24 September 2026). Until 31 October 2026 the totals of some ongoing initiatives lagged behind the register, because one of its lists returned outdated figures.
+
 ## Updates
 
-Data is automatically refreshed every 6 hours from the live dashboard.
+The dashboard checks the register every 6 hours. This repository is a snapshot, updated periodically; the date is given above.
 
 ## License
 

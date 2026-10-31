@@ -43,8 +43,6 @@ ECI(2024)000004,[ANONYMIZED],500.0,09/11/2024,1,1
 ECI(2024)000004,"European Center for Digital Action",38000.0,12/11/2024,0,0
 ECI(2024)000004,"Meliore Foundation",225000.0,06/12/2024,0,0
 ECI(2024)000004,"The Alliance for Gender Equality in Europe",90000.0,23/12/2024,0,0
-ECI(2024)000007,"Support provided to the ECI by various parties (economically non-quantifiable volunteer work)",0.0,01/08/2024,0,0
-ECI(2024)000007,[ANONYMIZED],24000.0,01/08/2025,1,1
 ECI(2024)000009,"Confederazione Nazionale Coldiretti",20000.0,10/06/2024,0,0
 ECI(2019)000007,"Bethlen Gábor Alap",1410.0,05/07/2019,0,0
 ECI(2019)000007,"Márton Judit",913.0,20/08/2020,0,0
@@ -312,7 +310,6 @@ ECI(2020)000002,"Friedrich Naumann Foundation for Freedom (2021 Cooperation Agre
 ECI(2020)000002,"Friedrich Naumann Foundation for Freedom (2022 Cooperation Agreement)",7000.0,11/03/2022,0,0
 ECI(2020)000002,"ECIT Foundation",500.0,01/01/2020,0,0
 ECI(2020)000002,"ECIT Foundation",5000.0,01/05/2020,0,0
-ECI(2018)000006,"Confederazione Nazionale Coltivatori Diretti",20000.0,01/10/2018,0,0
 ECI(2019)000011,"Science for Democracy - Flyers and Promotional Materials",500.0,31/12/2019,0,0
 ECI(2019)000011,"Associazione Luca Coscioni per la libertá di ricerca scientifica",800.0,05/06/2020,0,0
 ECI(2019)000011,"Crowdfunding launched by Marco Cappato",600.0,30/09/2020,0,0
@@ -444,27 +441,44 @@ ECI(2012)000012,[ANONYMIZED],2291.0,27/07/2012,1,1
 ECI(2012)000004,"World Society for the Protection of Animals",181878.0,11/04/2012,0,0
 ECI(2012)000004,"Compassion in World Farming",72755.0,11/04/2012,0,0
 ECI(2012)000004,"Ben and Jerry's",90934.0,11/04/2012,0,0
+ECI(2024)000007,"Support provided to the ECI by various parties (economically non-quantifiable volunteer work)",0.0,01/08/2024,0,0
+ECI(2024)000007,[ANONYMIZED],24000.0,01/08/2025,1,1
+ECI(2018)000006,"Confederazione Nazionale Coltivatori Diretti",20000.0,01/10/2018,0,0
 ECI(2024)000011,"Entheon Foundation",25000.0,01/12/2025,0,0
 ECI(2024)000011,"Alek Wlezien",500.0,20/04/2025,1,0
 ECI(2024)000011,[ANONYMIZED],45000.0,22/04/2025,1,1
 ECI(2024)000006,"Association pour l'emploi sans carbone",6252.0,25/04/2024,0,0
-ECI(2025)000005,"European Left Alliance",7281.0,01/02/2026,0,0
-ECI(2025)000005,"European Left Alliance",25000.0,12/01/2026,0,0
-ECI(2025)000002,"Charities Aid Foundation America ",8500.0,11/01/2025,0,0
-ECI(2025)000002,"Fondation Salvia ",51076.32,23/07/2025,0,0
-ECI(2025)000002,"Fondation Salvia ",56679.74,03/02/2026,0,0
 ECI(2023)000005,"ASOCIAŢIA PENTRU RENAŞTEREA VALORILOR DEMOCRAŢIEI",3000.0,01/11/2023,0,0
 ECI(2022)000005,"European Respiratory Society",5000.0,27/03/2023,0,0
 ECI(2022)000005,Nofumadores.org,3713.82,28/02/2023,0,0
-ECI(2022)000005,Nofumadores.org,3000.0,14/09/2022,0,0
 ECI(2022)000005,ENSP,8891.87,07/12/2022,0,0
+ECI(2022)000005,Nofumadores.org,3000.0,14/09/2022,0,0
 ECI(2022)000005,"EU_BUL WHO Country Office, Bulgaria",2064.0,20/10/2022,0,0
-ECI(2020)000005,"Médecine pour le Peuple - Geneeskunde voor het Volk",20000.0,30/03/2021,0,0
-ECI(2020)000005,"Viva Salud",4000.0,01/04/2021,0,0
-ECI(2020)000005,"Medicina Democratica Onlus",2303.0,31/05/2021,0,0
-ECI(2020)000005,"Medicina Democratica Onlus",663.0,04/06/2021,0,0
-ECI(2020)000005,WSM,6050.0,11/10/2021,0,0
-ECI(2020)000005,"Oxfam EU",1100.0,30/11/2021,0,0
 ECI(2020)000005,WSM,150.0,30/11/2021,0,0
+ECI(2020)000005,"Medicina Democratica Onlus",663.0,04/06/2021,0,0
+ECI(2020)000005,"Viva Salud",4000.0,01/04/2021,0,0
+ECI(2020)000005,"Oxfam EU",1100.0,30/11/2021,0,0
+ECI(2020)000005,WSM,6050.0,11/10/2021,0,0
+ECI(2020)000005,"Médecine pour le Peuple - Geneeskunde voor het Volk",20000.0,30/03/2021,0,0
+ECI(2020)000005,"Medicina Democratica Onlus",2303.0,31/05/2021,0,0
 ECI(2020)000005,"not yet",0.0,01/07/2020,0,0
 ECI(2020)000005,"Médecine pour le Peuple - Geneeskunde voor het Volk",2250.0,13/09/2020,0,0
+ECI(2026)000008,"Franz Schäfer",676.0,07/08/2026,1,0
+ECI(2026)000008,"Attac Österreich",1000.0,29/04/2026,0,0
+ECI(2025)000005,"European Left Alliance",174339.0,02/06/2026,0,0
+ECI(2025)000005,"European Left Alliance",17350.0,12/05/2026,0,0
+ECI(2025)000005,"European Left Alliance",7281.0,01/02/2026,0,0
+ECI(2025)000005,"European Left Alliance",25000.0,12/01/2026,0,0
+ECI(2026)000006,"Stiftung Gekko",4500.0,28/05/2026,0,0
+ECI(2026)000006,"Protect the Planet",10000.0,24/12/2025,0,0
+ECI(2026)000006,"Winter Stiftung für Rechte der Natur",7000.0,09/01/2026,0,0
+ECI(2026)000010,"VOLT EUROPA A.I.S.B.L.",750.0,14/09/2026,0,0
+ECI(2026)000010,"HouseEurope! gGmbH (non-profit)",900.0,14/09/2026,0,0
+ECI(2026)000010,"HouseEurope! gGmbH (non-profit)",0.0,01/01/2026,0,0
+ECI(2026)000001,"gian elio de marco",0.0,15/08/2026,1,0
+ECI(2026)000001,"gian elio de marco",0.0,14/06/2026,0,0
+ECI(2025)000002,"DEAR project",3262.0,01/01/2026,0,0
+ECI(2025)000002,"Charities Aid Foundation America",8500.0,11/01/2025,0,0
+ECI(2025)000002,"Fondation Salvia",56679.74,03/02/2026,0,0
+ECI(2025)000002,"Fondation Salvia",51076.32,23/07/2025,0,0
+ECI(2025)000002,Artivazione,500.0,06/03/2026,0,0
